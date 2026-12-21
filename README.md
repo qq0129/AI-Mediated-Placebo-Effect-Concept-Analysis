@@ -33,7 +33,7 @@ python -m spacy download en_core_web_sm
 7. `python step06b_subcluster.py` — sub-clustering of concept-relevant
    clusters with the same stability validation and pre-specified adoption
    gates → `data/output/subclusters.csv`, `subcluster_stability.txt`
-8. `python step08_umap.py` — UMAP visualization
+8. `python step07_umap.py` — UMAP visualization
    → `data/output/umap_clusters.png`
 9. `python step08b_umap_subclusters.py` — UMAP panels of the sub-cluster
    structure within each concept-relevant cluster

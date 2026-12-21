@@ -6,7 +6,7 @@ Methodological reference: Lee et al. npj Digital Medicine (2026). https://doi.or
 
 ## Requirements
 
-- Python 3.11 (the reference paper used 3.11.2)
+- Python 3.11.9
 - Install dependencies:
 
 ```bash

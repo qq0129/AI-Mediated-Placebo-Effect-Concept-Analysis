@@ -3,7 +3,7 @@
 step08: UMAP 2-D visualization (figure for the paper)
 Input:  embeddings.npy, clusters.csv
 Output: data/output/umap_clusters.png
-Run:    python step08_umap.py
+Run:    python step07_umap.py
 """
 import numpy as np
 import pandas as pd
